@@ -1,0 +1,21 @@
+# 忽略临时文件
+*.tmp
+*.temp
+
+# 忽略系统文件
+Thumbs.db
+.DS_Store
+
+# 忽略编辑器文件
+.vscode/
+.idea/
+
+# 忽略npm依赖
+node_modules/
+
+# 忽略构建产物
+build/
+dist/
+
+# 忽略日志文件
+*.log
